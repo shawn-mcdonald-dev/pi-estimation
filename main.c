@@ -29,7 +29,7 @@ int main(int argc, char **argv)
     if (argc != 2) {
         printf("Usage: %s <n>\n", argv[0]);
         printf("  n must be a positive integer\n");
-        return EXIT_FAILURE;
+        return 1;
     }
 
     long long n = atoll(argv[1]);
