@@ -24,3 +24,6 @@ a.out
 
 # Makefile-generated dependency files (if added later)
 *.d
+
+# python venv
+.env
