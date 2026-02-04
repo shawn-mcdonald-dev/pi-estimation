@@ -14,9 +14,7 @@ module load cpu
 module load slurm
 module load gcc/10.2.0
 
-make clean all
-
-N_VALUES=(1000 2000 5000 10000 20000 50000 100000 200000 500000 1000000)
+N_VALUES=(1000 2000 4000 8000 16000 32000 64000 128000 256000 512000)
 NUM_RUNS=5
 
 echo "n,run,time_seconds,pi_estimate"
