@@ -49,19 +49,6 @@ plt.savefig("mean_runtime_vs_n.png", dpi=300)
 plt.close()
 
 # -------------------------------
-# 2. Individual Runs vs. n
-# -------------------------------
-plt.figure()
-plt.scatter(df["n"], df["time_seconds"])
-plt.xlabel("Number of Terms (n)")
-plt.ylabel("Runtime (seconds)")
-plt.title("Individual Runtime Measurements vs. n")
-plt.grid(True)
-plt.tight_layout()
-plt.savefig("individual_runs_vs_n.png", dpi=300)
-plt.close()
-
-# -------------------------------
 # 4. Standard Deviation vs. n
 # -------------------------------
 plt.figure()
